@@ -101,7 +101,8 @@ Cập nhật mỗi khi một chức năng đổi trạng thái.
 | Sửa, dựng lại trên Studio | Đã kiểm thử | 01/12/2026 | 2 video đã đóng gói |
 | Hiệu ứng điểm nhấn (`effects`) | Đã kiểm thử | 01/12/2026 | |
 | Storyboard | Đã kiểm thử | 01/12/2026 | Chỉ làm khi anh yêu cầu |
-| Hồ sơ thương hiệu HTOP | Chưa xây | | Ưu tiên 1 |
+| Hồ sơ thương hiệu HTOP | Đã duyệt lần 1 | 01/12/2026 | 3 file + assets. Còn vài mục [?] (tên gói táo đỏ, granola, kênh TikTok, CTA bán lẻ). Kiểm thử thật khi dựng video HTOP tiếp theo |
+| Hồ sơ thương hiệu MUD | Chưa xây | | Hồ sơ riêng, không gộp vào HTOP (anh chốt 01/12/2026) |
 | Phân tích source có lưu lại | Chưa xây | | |
 | Tách clip, đổi tỉ lệ | Một phần | | `bo-cat-short` có, đổi tỉ lệ chưa có |
 | Nghiên cứu video cùng ngành | Một phần | | |
