@@ -20,3 +20,6 @@ _tmp/
 *.env
 *.pem
 *.key
+
+# Phien am nguyen van quang cao cua don vi khac: chi luu tren may (kho cong khai)
+references/video-samples/phien-am/

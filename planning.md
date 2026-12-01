@@ -105,10 +105,10 @@ Cập nhật mỗi khi một chức năng đổi trạng thái.
 | Hồ sơ thương hiệu MUD | Chưa xây | | Hồ sơ riêng, không gộp vào HTOP (anh chốt 01/12/2026) |
 | Phân tích source có lưu lại | Chưa xây | | |
 | Tách clip, đổi tỉ lệ | Một phần | | `bo-cat-short` có, đổi tỉ lệ chưa có |
-| Nghiên cứu video cùng ngành | Một phần | | |
-| Kho công thức kịch bản | Chưa xây | | |
+| Nghiên cứu video cùng ngành | Đang thử | 01/12/2026 | 19 quảng cáo tuyển sỉ từ Thư viện quảng cáo Meta; tải và phiên âm 8 video (5 có lời nói). Làm tay, chưa đóng gói thành skill |
+| Kho công thức kịch bản | Đang thử | 01/12/2026 | `kb-si-tuyen-dai-ly.md` v0.2: 6 công thức hướng sỉ (v0.1 anh đã duyệt). Chưa có công thức bán lẻ |
 | Kho công thức dựng | Một phần | | |
-| Viết kịch bản dùng chung | Chưa xây | | |
+| Viết kịch bản (`kich-ban-video`) | Đang thử | 01/12/2026 | Skill + `dem_chu.py`. Đã chạy thử 1 chủ đề HTOP 45s (`VIEC-DANG-LAM\2026-12-01-thu-kich-ban-htop-chiet-khau`): công cụ đếm chữ bắt được bản v1 quá ngắn, v2 đạt. Chưa dùng cho video quay thật |
 | Đánh giá hiệu quả | Chưa xây | | |
 | GitHub | Đã kiểm thử | 01/12/2026 | Git đã cài, đã push 2 kho công khai |
 | Workflow, README | Một phần | 01/12/2026 | Có README; `workflows\` mới có khung |
