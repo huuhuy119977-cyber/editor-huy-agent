@@ -88,7 +88,7 @@ Anh tốn thời gian nhất ở **kịch bản** và **dựng**, nên hai việ
 | Thương hiệu làm hồ sơ trước | **HTOP**. Dự án mới thì bổ sung sau. Các hồ sơ tách riêng, không lẫn nhau |
 | Việc tốn thời gian nhất | **Kịch bản và dựng** |
 | Nơi lưu source, thành phẩm | Tạm thời chỉ trên ổ D. Chưa dùng Google Drive |
-| Đưa lên GitHub | Anh hỏi tác dụng, chưa quyết |
+| Đưa lên GitHub | Đã đưa lên ngày 01/12/2026, **để công khai** theo quyết định của anh: `huuhuy119977-cyber/editor-huy-agent`, `huuhuy119977-cyber/editor-huy-skills` |
 | Số liệu quảng cáo | Anh xem được |
 
 ## 7. Bảng theo dõi chức năng
@@ -109,4 +109,5 @@ Cập nhật mỗi khi một chức năng đổi trạng thái.
 | Kho công thức dựng | Một phần | | |
 | Viết kịch bản dùng chung | Chưa xây | | |
 | Đánh giá hiệu quả | Chưa xây | | |
-| Workflow, README, GitHub | Chưa xây | | Chưa cài Git |
+| GitHub | Đã kiểm thử | 01/12/2026 | Git đã cài, đã push 2 kho công khai |
+| Workflow, README | Một phần | 01/12/2026 | Có README; `workflows\` mới có khung |

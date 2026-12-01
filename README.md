@@ -3,13 +3,14 @@
 Agent dựng video người nói (quảng cáo, livestream, chia sẻ kiến thức) chạy trong Claude Code trên máy Windows của anh Huy.
 Xếp theo khung 7 trang "Hướng dẫn Marketer tự xây Agent Edit Video". Kế hoạch và trạng thái từng chức năng: [`planning.md`](planning.md).
 
-## Kho GitHub (riêng tư)
+## Kho GitHub (CÔNG KHAI, anh chọn ngày 01/12/2026)
 | Kho | Chứa | Thư mục trên máy |
 |---|---|---|
-| `editor-huy-agent` (kho này) | `CLAUDE.md`, `planning.md`, `references\`, `workflows\`, hướng dẫn, nhật ký dựng | `D:\Editor Huy` |
-| `editor-huy-skills` | 50+ skill (`SKILL.md`, mã xử lý, mẫu, font) | `D:\EDIT VIDEO CLAUDE\SKILLS-AI` |
+| [`editor-huy-agent`](https://github.com/huuhuy119977-cyber/editor-huy-agent) (kho này) | `CLAUDE.md`, `planning.md`, `references\`, `workflows\`, hướng dẫn, nhật ký dựng | `D:\Editor Huy` |
+| [`editor-huy-skills`](https://github.com/huuhuy119977-cyber/editor-huy-skills) | 50+ skill (`SKILL.md`, mã xử lý, mẫu, font) | `D:\EDIT VIDEO CLAUDE\SKILLS-AI` |
 
-**Không đưa lên GitHub:** video gốc, video xuất, source, ảnh storyboard có hình khách, thư viện cài đặt (`.venv`, `node_modules`), file `.dll/.exe`, khoá API, mật khẩu.
+Hai kho để công khai: ai có link cũng xem được. Vì vậy trước mỗi lần commit phải kiểm tra:
+**Không đưa lên GitHub:** video gốc, video xuất, source, ảnh storyboard có hình khách, thư viện cài đặt (`.venv`, `node_modules`), file `.dll/.exe`, khoá API, mật khẩu, token. Thông tin nội bộ của khách (giá nhập, chiết khấu chưa công bố, số liệu ads, hợp đồng) không ghi vào file được commit.
 
 ## Mở dự án
 Claude, tab Code, New session, chọn thư mục `D:\Editor Huy`. Chi tiết: [`HUONG-DAN.md`](HUONG-DAN.md).

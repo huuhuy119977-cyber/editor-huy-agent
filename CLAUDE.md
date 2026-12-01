@@ -7,7 +7,7 @@ Dự án được xếp theo khung 7 trang "Hướng dẫn Marketer tự xây Ag
 - Kho kiến thức: `references\` (xem `references\README.md`). Quy trình phối hợp skill: `workflows\`.
 - **Hồ sơ thương hiệu tách riêng**: mỗi thương hiệu một thư mục `references\brand\<ma>\` (đang có: `htop`). Làm thương hiệu nào chỉ đọc hồ sơ thương hiệu đó; không mang giá, ưu đãi, câu chữ, cam kết của thương hiệu này sang thương hiệu khác. Kho công thức dùng chung chỉ chứa cấu trúc không gắn thương hiệu.
 - Công thức và hồ sơ chỉ lưu khi anh đã duyệt; sửa thì tạo phiên bản mới, không ghi đè.
-- Có lưu phiên bản trên GitHub (kho riêng tư): xem `README.md`.
+- Lưu phiên bản trên GitHub, 2 kho **công khai** (anh chọn 01/12/2026): `editor-huy-agent` = thư mục này, `editor-huy-skills` = `SKILLS-AI`. Xem `README.md`. Sửa skill hoặc công thức xong và anh đã duyệt thì commit, push (Git đã lưu đăng nhập). Vì công khai: trước mỗi commit quét khoá API, token, mật khẩu, thông tin nội bộ của khách (giá nhập, chiết khấu chưa công bố, số liệu ads); hồ sơ thương hiệu chỉ ghi thông tin khách đã công khai hoặc anh cho phép.
 
 ## Skill
 53 skill trong `.claude\skills\` là junction trỏ về `D:\EDIT VIDEO CLAUDE\SKILLS-AI` (bản gốc duy nhất). Sửa skill là sửa bản gốc. Bản đồ đầy đủ: `D:\EDIT VIDEO CLAUDE\SKILLS-AI\INDEX.md` và `D:\EDIT VIDEO CLAUDE\DANH-SACH-SKILL.md`.
