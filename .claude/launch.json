@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "editor-huy",
+      "runtimeExecutable": "D:\\EDIT VIDEO CLAUDE\\TOOLS\\Python312\\python.exe",
+      "runtimeArgs": ["-I", "D:\\EDIT VIDEO CLAUDE\\SKILLS-AI\\editor-huy\\editor\\server.py", "--port", "8765"],
+      "port": 8765
+    }
+  ]
+}

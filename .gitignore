@@ -1,0 +1,22 @@
+# Skill nằm ở kho riêng (editor-huy-skills); đây chỉ là junction trỏ về SKILLS-AI
+.claude/skills/
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+
+# Ảnh, video storyboard có hình của khách: không đưa lên
+storyboard/
+
+# Video, âm thanh, file tạm
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.tmp
+_tmp/
+
+# Bí mật
+.env
+*.env
+*.pem
+*.key
