@@ -43,7 +43,7 @@ Anh không nói rõ hướng nào thì hỏi lại, không tự chọn. Không t
 - Thời điểm: "mùa kinh doanh lớn nhất năm" (cuối năm, Tết) **[? anh xác nhận]**.
 
 ## Còn chưa xác nhận (hỏi khi cần)
-1. Tên thương mại của gói táo đỏ và gói granola Nhật.
+1. Tên thương mại của gói táo đỏ và gói granola Nhật. Bản phiên âm source video 1 (large-v3-turbo) nghe thấy câu "Ăn ngon thì có **vô đỉnh vị**…" ở giây 26,5: có phải tên nhãn đồ ăn của HTOP không?
 2. Kênh ngoài Facebook Reels (TikTok?).
 3. Tên và chức danh người nói (nếu cần ghi trên video).
 4. Website, fanpage, số điện thoại hoặc Zalo chính thức để đặt ở CTA (nếu khách cho phép).

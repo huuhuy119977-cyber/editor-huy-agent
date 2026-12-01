@@ -27,6 +27,7 @@ Thiếu footage không phải lý do bỏ trám: dùng cảnh trong clip gốc, 
 Chọn skill theo loại việc:
 - Anh nêu **lĩnh vực / phong cách / mục đích / nền tảng** (vd. "lĩnh vực sức khoẻ dinh dưỡng, phong cách chia sẻ kiến thức, mục đích chạy ads thu khách, nền tảng Facebook Reels"): gọi `phong-cach-theo-chu-de`, mở đúng một thư mục ở mỗi trục (`1-linh-vuc`, `2-phong-cach\<nhóm A–E>`, `3-muc-dich`, `4-nen-tang`, tuỳ chọn `5-doi-tuong`), đọc `HUONG-DAN.md` (và `NHOM.md` của nhóm phong cách), rồi dựng bằng công cụ file phong cách chỉ định. Mâu thuẫn thì ưu tiên: quy định lĩnh vực > kỹ thuật nền tảng > mục đích > đối tượng > phong cách. Luật cố định của anh (không chữ đỏ, zoom tối giản, không emoji trừ khi dặn, không storyboard) luôn giữ.
 - Viết kịch bản lời thoại (chưa có video, anh cần lời để quay): `kich-ban-video` (đọc hồ sơ thương hiệu + `references\script-formulas\`).
+- Phân tích, lọc, gắn Tag source trước khi dựng: `source-analysis` (lưu `<dự án>\brief\analysis\`). Khi dựng bằng `editor-huy`, nếu đã có `brief\analysis\catalog.json` thì **dùng lại** `words\Fxx.json`, transcript và Tag cảnh, không phiên âm lại.
 - Video người nói cần dựng có điểm nhấn: `editor-huy` (đạo diễn dựng, gọi các skill dưới).
 - Chưa rõ dùng gì: `video-dieu-phoi` (tự phân cảnh, tự chọn bộ/mô-đun).
 - Video người nói → short 9:16: `bo-short-doc`. Quảng cáo: `bo-quang-cao`. Video dài → nhiều short: `bo-cat-short`. YouTube dài 16:9: `bo-youtube-dai`.

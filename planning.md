@@ -103,7 +103,7 @@ Cập nhật mỗi khi một chức năng đổi trạng thái.
 | Storyboard | Đã kiểm thử | 01/12/2026 | Chỉ làm khi anh yêu cầu |
 | Hồ sơ thương hiệu HTOP | Đã duyệt lần 1 | 01/12/2026 | 3 file + assets. Còn vài mục [?] (tên gói táo đỏ, granola, kênh TikTok, CTA bán lẻ). Kiểm thử thật khi dựng video HTOP tiếp theo |
 | Hồ sơ thương hiệu MUD | Chưa xây | | Hồ sơ riêng, không gộp vào HTOP (anh chốt 01/12/2026) |
-| Phân tích source có lưu lại | Chưa xây | | |
+| Phân tích source có lưu lại (`source-analysis`) | Đang thử | 01/12/2026 | `phan_tich_source.py` + `gan_tag.py`. Chạy thử trên `VIDEO-GOC\Ngũ Cốc` (3 file, 50 cảnh): sửa 4 lỗi tự phát hiện (phiên âm ảo, báo lặp nhầm, lời trùng, tên riêng); lưu đệm chạy lại 37s, giữ Tag. Chưa dùng trong một lần dựng thật |
 | Tách clip, đổi tỉ lệ | Một phần | | `bo-cat-short` có, đổi tỉ lệ chưa có |
 | Nghiên cứu video cùng ngành | Đang thử | 01/12/2026 | 19 quảng cáo tuyển sỉ từ Thư viện quảng cáo Meta; tải và phiên âm 8 video (5 có lời nói). Làm tay, chưa đóng gói thành skill |
 | Kho công thức kịch bản | Đang thử | 01/12/2026 | `kb-si-tuyen-dai-ly.md` v0.2: 6 công thức hướng sỉ (v0.1 anh đã duyệt). Chưa có công thức bán lẻ |
