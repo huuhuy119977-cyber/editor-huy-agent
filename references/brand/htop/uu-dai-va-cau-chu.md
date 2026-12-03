@@ -24,6 +24,10 @@
 - Không ghi "nội địa Nhật", "chính hãng" cho sản phẩm khi chưa có giấy tờ nguồn gốc (video 1 dùng theo lời người nói).
 - Không dùng giá, ưu đãi, câu chữ của thương hiệu khác. Dầu gội bùn khoáng chỉ gọi là "dầu gội bùn khoáng HTOP Beauty"; không lấy câu chữ, ưu đãi của hồ sơ MUD (hồ sơ riêng).
 - Nhãn thời trang viết đúng **ZANG0**, không viết "Giang", "Zang O".
+- Nhãn đồ ăn viết đúng **Vua Định Vị**, không viết "Vô Định Vị", "Vô Đỉnh Vị" (phiên âm máy hay nghe nhầm).
+
+## Sửa phiên âm cho HTOP (dùng với `source-analysis --sua`)
+`Hattop=HTOP;tếp=tệp;giang Việt Nam=ZANG0;vô đỉnh vị=Vua Định Vị;vô định vị=Vua Định Vị`
 - Video sỉ không nói giá lẻ; video bán lẻ không nói chiết khấu đại lý.
 
 ## Lịch sử thay đổi

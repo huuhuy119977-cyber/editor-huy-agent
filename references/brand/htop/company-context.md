@@ -20,7 +20,7 @@ Anh không nói rõ hướng nào thì hỏi lại, không tự chọn. Không t
 ## Nhóm sản phẩm (theo video 1)
 | Nhóm | Sản phẩm nhắc tới | Ghi chú |
 |---|---|---|
-| Ăn | Cơm cháy, táo đỏ, ngũ cốc (granola) nội địa Nhật | Hình có gói "Táo Đỏ Phú Quý" màu tím, gói granola Nhật "ふわサク グラノーラ" **[? tên thương mại, nhà sản xuất]** |
+| Ăn | Nhãn đồ ăn **Vua Định Vị** (anh xác nhận 03/12/2026): cơm cháy, táo đỏ, ngũ cốc (granola) nội địa Nhật | Lời video 1: "Ăn ngon thì có Vua Định Vị với rất nhiều những sản phẩm…". Viết đúng `Vua Định Vị`. Hình có gói "Táo Đỏ Phú Quý" màu tím, gói granola Nhật "ふわサク グラノーラ" **[? tên từng gói, nhà sản xuất]** |
 | Mặc | Thời trang **ZANG0** (đọc là "Zang Không Độ"), "nhiều bộ sưu tập đẳng cấp, chất vải đẹp" | Viết đúng `ZANG0` (chữ O cuối là số 0). Lời thoại video 1 nghe như "giang Việt Nam" |
 | Làm đẹp | **HTOP Beauty**, nổi bật dòng **dầu gội bùn khoáng** | Trong hồ sơ HTOP chỉ nhắc ở mức "dầu gội bùn khoáng HTOP Beauty". Thương hiệu **MUD là hồ sơ riêng** (anh chốt), không gộp vào đây, không lấy thông tin MUD sang |
 
@@ -43,7 +43,7 @@ Anh không nói rõ hướng nào thì hỏi lại, không tự chọn. Không t
 - Thời điểm: "mùa kinh doanh lớn nhất năm" (cuối năm, Tết) **[? anh xác nhận]**.
 
 ## Còn chưa xác nhận (hỏi khi cần)
-1. Tên thương mại của gói táo đỏ và gói granola Nhật. Bản phiên âm source video 1 (large-v3-turbo) nghe thấy câu "Ăn ngon thì có **vô đỉnh vị**…" ở giây 26,5: có phải tên nhãn đồ ăn của HTOP không?
+1. Tên từng gói táo đỏ, granola Nhật trong nhãn Vua Định Vị (nếu cần ghi trên video).
 2. Kênh ngoài Facebook Reels (TikTok?).
 3. Tên và chức danh người nói (nếu cần ghi trên video).
 4. Website, fanpage, số điện thoại hoặc Zalo chính thức để đặt ở CTA (nếu khách cho phép).
