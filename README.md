@@ -1,5 +1,9 @@
 # Agent Edit Video: Editor Huy
 
+Hai agent:
+- **EH Xưởng Dựng** = thư mục `D:\Editor Huy`: dựng video mới, viết kịch bản, phân tích source, xây skill.
+- **EH Hậu Kỳ** = thư mục `D:\EDIT VIDEO CLAUDE\VIDEO-XUAT` (tên cũ Editor Huy Studio): xem, sửa, dựng lại video đã giao.
+
 Agent dựng video người nói (quảng cáo, livestream, chia sẻ kiến thức) chạy trong Claude Code trên máy Windows của anh Huy.
 Xếp theo khung 7 trang "Hướng dẫn Marketer tự xây Agent Edit Video". Kế hoạch và trạng thái từng chức năng: [`planning.md`](planning.md).
 
@@ -29,7 +33,7 @@ Hãy sử dụng Agent Edit Video để thực hiện yêu cầu sau:
 |---|---|
 | Video gốc | `D:\EDIT VIDEO CLAUDE\VIDEO-GOC\` |
 | Làm việc từng video | `D:\EDIT VIDEO CLAUDE\VIEC-DANG-LAM\<ngày-tên>\` |
-| Video đã giao (sửa trên Editor Huy Studio) | `D:\EDIT VIDEO CLAUDE\VIDEO-XUAT\<tên> (Editor Huy)\` |
+| Video đã giao (sửa trên agent EH Hậu Kỳ) | `D:\EDIT VIDEO CLAUDE\VIDEO-XUAT\<tên> (Editor Huy)\` |
 | Tư liệu (ảnh, font, footage, logo, nhạc, SFX) | `D:\EDIT VIDEO CLAUDE\TU-LIEU\` |
 | Công cụ (ffmpeg, node, Python) | `D:\EDIT VIDEO CLAUDE\TOOLS\` |
 

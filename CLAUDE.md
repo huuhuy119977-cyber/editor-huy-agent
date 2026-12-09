@@ -1,4 +1,6 @@
-# Editor Huy: dự án edit video
+# EH Xưởng Dựng (Agent Edit Video của Editor Huy)
+
+**Vai trò: xưởng dựng.** Làm video mới từ video gốc: viết kịch bản, phân tích source, dựng, kiểm, đóng gói giao; xây và sửa skill, hồ sơ thương hiệu, công thức, GitHub. Agent anh em là **EH Hậu Kỳ** (`D:\EDIT VIDEO CLAUDE\VIDEO-XUAT`, tên cũ Editor Huy Studio): chỉ xem, sửa, dựng lại video đã giao. Hai agent có trí nhớ riêng; điều cần cả hai cùng biết thì ghi vào file dùng chung (`references\`, `planning.md`).
 
 Người dùng nói tiếng Việt, xưng "anh"; Claude xưng "em". Máy Windows 10, shell PowerShell 5.1.
 
@@ -16,7 +18,7 @@ Dự án được xếp theo khung 7 trang "Hướng dẫn Marketer tự xây Ag
 Mọi lần edit video người nói (short, quảng cáo, kể chuyện), kể cả khi anh gọi thẳng `bo-short-doc` / `bo-quang-cao` / `video-dieu-phoi`, đều theo skill **`editor-huy`**:
 1. Đọc `NHAT-KY-DUNG.md`, chọn phong cách khác video trước và 1–2 chiêu riêng.
 2. Viết bản đồ dựng theo lời nói (zoom in/out, đóng băng, cảnh trám, chữ, SFX), chạy `kiem_mat_do.py` đến khi đạt chuẩn trong `editor-huy\chuan.json`, rồi **dựng thẳng cả video** (anh bỏ bước storyboard ngày 24/11/2026: không xuất, không chờ duyệt storyboard; chỉ làm khi anh yêu cầu trong lần đó).
-3. Dựng xong phải tự xem contact sheet, đối chiếu bản đồ dựng, rồi ghi một dòng vào `NHAT-KY-DUNG.md`. **Giao thành thư mục video** `VIDEO-XUAT\<ten> (Editor Huy)\`, đủ mọi thành phần và trang chỉnh sửa (`editor-huy\editor\dong_goi.py`). Anh mở thư mục đó trong Claude Code, hoặc bấm đúp `MO-EDITOR.cmd`, là sửa tiếp được. Từ đây mở danh sách mọi video: `preview_start` tên `editor-huy` (cổng 8765). Dự án riêng **Editor Huy Studio** = thư mục `D:\EDIT VIDEO CLAUDE\VIDEO-XUAT`:
+3. Dựng xong phải tự xem contact sheet, đối chiếu bản đồ dựng, rồi ghi một dòng vào `NHAT-KY-DUNG.md`. **Giao thành thư mục video** `VIDEO-XUAT\<ten> (Editor Huy)\`, đủ mọi thành phần và trang chỉnh sửa (`editor-huy\editor\dong_goi.py`). Anh mở thư mục đó trong Claude Code, hoặc bấm đúp `MO-EDITOR.cmd`, là sửa tiếp được. Từ đây mở danh sách mọi video: `preview_start` tên `editor-huy` (cổng 8765). Agent **EH Hậu Kỳ** (tên cũ Editor Huy Studio) = thư mục `D:\EDIT VIDEO CLAUDE\VIDEO-XUAT`:
 - có `CLAUDE.md`, `.claude\launch.json` (`editor-studio`, cổng 8770), lối tắt `Editor Huy Studio.cmd`;
 - chỉ để xem, sửa, dựng lại video đã giao;
 - dựng video mới vẫn làm ở đây. Chi tiết: Bước 4b trong skill `editor-huy`.

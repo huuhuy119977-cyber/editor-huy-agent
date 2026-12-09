@@ -12,7 +12,7 @@
 | Thương hiệu đã làm | Dầu gội MUD (bùn khoáng): quảng cáo UGC, livestream KOL, Black Friday, freeship. HTOP ngũ cốc: tuyển đại lý (B2B). BS Lượng: kênh sức khoẻ thận và tiểu đường. SUPPRO CERNA: dinh dưỡng cho người tiểu đường |
 | Dạng video chính | Video người nói 9:16 (quảng cáo bán hàng, livestream cắt lại, chia sẻ kiến thức), dài 60–160 giây |
 | Nền tảng | Facebook Reels, TikTok (chạy ads thu khách và phân phối tự nhiên) |
-| Quy trình hiện tại | Anh đưa video gốc (thường đã cắt sẵn), em dựng theo skill `editor-huy`, giao thư mục video trong `VIDEO-XUAT`, anh xem và sửa trên Editor Huy Studio |
+| Quy trình hiện tại | Anh đưa video gốc (thường đã cắt sẵn), em dựng theo skill `editor-huy`, giao thư mục video trong `VIDEO-XUAT`, anh xem và sửa trên agent EH Hậu Kỳ (tên cũ Editor Huy Studio) |
 | Gu đã chốt | Không chữ đỏ, không icon, emoji, sticker. Zoom tối giản, luôn thấy sản phẩm. Bảng chữ cách ≥6s. SFX whoosh/pop nhẹ. Giữ 90–100% lời. Không storyboard trừ khi anh yêu cầu |
 
 ## 2. Đối chiếu 10 skill của tài liệu với hệ thống hiện có
